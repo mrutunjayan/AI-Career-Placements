@@ -5,7 +5,7 @@ import {
   getRecruiterProfile,
   updateRecruiterProfile,
   getRecruiterDashboard
-} from "../controllers/recruiterController.js";
+} from "../Controllers/recruiterController.js";
 
 import { protect } from "../middleware/authMiddleware.js";
 import { authorizeRoles } from "../middleware/roleMiddleware.js";
@@ -21,3 +21,4 @@ router.put("/profile", updateRecruiterProfile);
 router.get("/dashboard", getRecruiterDashboard);
 
 export default router;
+

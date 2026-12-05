@@ -7,7 +7,7 @@ import {
   getStudentDashboard,
   getStudentSkills,
   getStudentRecommendations
-} from "../controllers/studentController.js";
+} from "../Controllers/studentController.js";
 
 import { protect } from "../middleware/authMiddleware.js";
 import { authorizeRoles } from "../middleware/roleMiddleware.js";
@@ -25,3 +25,4 @@ router.get("/skills", getStudentSkills);
 router.get("/recommendations", getStudentRecommendations);
 
 export default router;
+

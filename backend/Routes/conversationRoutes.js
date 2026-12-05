@@ -3,7 +3,7 @@ import {
   getConversationMessages,
   getConversations,
   openConversation
-} from "../controllers/conversationController.js";
+} from "../Controllers/conversationController.js";
 import { protect } from "../middleware/authMiddleware.js";
 import { authorizeRoles } from "../middleware/roleMiddleware.js";
 

@@ -8,7 +8,7 @@ import {
   updateJob,
   deleteJob,
   getMyJobs
-} from "../controllers/jobController.js";
+} from "../Controllers/jobController.js";
 
 import { protect } from "../middleware/authMiddleware.js";
 import { authorizeRoles } from "../middleware/roleMiddleware.js";
@@ -54,3 +54,4 @@ router.delete(
 );
 
 export default router;
+

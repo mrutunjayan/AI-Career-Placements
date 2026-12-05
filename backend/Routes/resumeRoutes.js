@@ -7,7 +7,7 @@ import {
   getMyResumes,
   getResumeById,
   deleteResume
-} from "../controllers/resumeController.js";
+} from "../Controllers/resumeController.js";
 
 import { protect } from "../middleware/authMiddleware.js";
 import { authorizeRoles } from "../middleware/roleMiddleware.js";
@@ -37,3 +37,4 @@ router.get("/:id", getResumeById);
 router.delete("/:id", deleteResume);
 
 export default router;
+

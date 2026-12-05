@@ -7,7 +7,7 @@ import {
   getMyApplications,
   getJobApplicants,
   updateApplicationStatus
-} from "../controllers/applicationController.js";
+} from "../Controllers/applicationController.js";
 
 import { protect } from "../middleware/authMiddleware.js";
 import { authorizeRoles } from "../middleware/roleMiddleware.js";
@@ -52,3 +52,4 @@ router.patch(
 );
 
 export default router;
+

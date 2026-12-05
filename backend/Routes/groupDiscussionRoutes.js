@@ -5,7 +5,7 @@ import {
   getGroupDiscussion,
   getGroupDiscussionHistory,
   startGroupDiscussion
-} from "../controllers/groupDiscussionController.js";
+} from "../Controllers/groupDiscussionController.js";
 import { protect } from "../middleware/authMiddleware.js";
 import { authorizeRoles } from "../middleware/roleMiddleware.js";
 

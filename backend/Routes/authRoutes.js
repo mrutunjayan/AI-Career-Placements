@@ -6,7 +6,7 @@ import {
   login,
   logout,
   getMe
-} from "../controllers/authController.js";
+} from "../Controllers/authController.js";
 
 import {
   optionalProtect,
@@ -24,3 +24,4 @@ router.post("/logout", protect, logout);
 router.get("/me", optionalProtect, getMe);
 
 export default router;
+

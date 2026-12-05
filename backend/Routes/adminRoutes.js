@@ -10,7 +10,7 @@ import {
   getAllJobs,
   adminDeleteJob,
   getPlacementAnalytics
-} from "../controllers/adminController.js";
+} from "../Controllers/adminController.js";
 
 import { protect } from "../middleware/authMiddleware.js";
 import { authorizeRoles } from "../middleware/roleMiddleware.js";
@@ -41,3 +41,4 @@ router.delete("/jobs/:id", adminDeleteJob);
 router.get("/analytics", getPlacementAnalytics);
 
 export default router;
+

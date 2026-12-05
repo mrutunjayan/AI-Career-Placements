@@ -7,7 +7,7 @@ import {
   completeInterview,
   getInterviewHistory,
   getInterviewFeedback
-} from "../controllers/interviewController.js";
+} from "../Controllers/interviewController.js";
 
 import { protect } from "../middleware/authMiddleware.js";
 import { authorizeRoles } from "../middleware/roleMiddleware.js";
@@ -33,3 +33,4 @@ router.get("/history", getInterviewHistory);
 router.get("/:id/feedback", getInterviewFeedback);
 
 export default router;
+
