@@ -28,17 +28,17 @@ import {
 } from "./Middleware/errorMiddleware.js";
 
 // Import routes
-import authRoutes from "./routes/authRoutes.js";
-import studentRoutes from "./routes/studentRoutes.js";
-import recruiterRoutes from "./routes/recruiterRoutes.js";
-import jobRoutes from "./routes/jobRoutes.js";
-import applicationRoutes from "./routes/applicationRoutes.js";
-import resumeRoutes from "./routes/resumeRoutes.js";
-import interviewRoutes from "./routes/interviewRoutes.js";
-import adminRoutes from "./routes/adminRoutes.js";
-import notificationRoutes from "./routes/notificationRoutes.js";
-import conversationRoutes from "./routes/conversationRoutes.js";
-import groupDiscussionRoutes from "./routes/groupDiscussionRoutes.js";
+import authRoutes from "./Routes/authRoutes.js";
+import studentRoutes from "./Routes/studentRoutes.js";
+import recruiterRoutes from "./Routes/recruiterRoutes.js";
+import jobRoutes from "./Routes/jobRoutes.js";
+import applicationRoutes from "./Routes/applicationRoutes.js";
+import resumeRoutes from "./Routes/resumeRoutes.js";
+import interviewRoutes from "./Routes/interviewRoutes.js";
+import adminRoutes from "./Routes/adminRoutes.js";
+import notificationRoutes from "./Routes/notificationRoutes.js";
+import conversationRoutes from "./Routes/conversationRoutes.js";
+import groupDiscussionRoutes from "./Routes/groupDiscussionRoutes.js";
 
 const app = express();
 const server = http.createServer(app);
@@ -123,4 +123,5 @@ const startServer = async () => {
 };
 
 startServer();
+
 
