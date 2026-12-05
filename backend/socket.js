@@ -2,8 +2,8 @@
 import { Server } from "socket.io";
 import jwt from "jsonwebtoken";
 import User from "./Models/User.js";
-import Conversation from "./models/Conversation.js";
-import Message from "./models/Message.js";
+import Conversation from "./Models/Conversation.js";
+import Message from "./Models/Message.js";
 
 const getCookieToken = (cookieHeader = "") => {
   const tokenCookie = cookieHeader.split(";").map((part) => part.trim())
