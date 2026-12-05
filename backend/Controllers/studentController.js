@@ -1,8 +1,8 @@
-import StudentProfile from "../models/StudentProfile.js";
-import Notification from "../models/Notification.js";
-import Application from "../models/Application.js";
-import Resume from "../models/Resume.js";
-import Job from "../models/Job.js";
+import StudentProfile from "../Models/StudentProfile.js";
+import Notification from "../Models/Notification.js";
+import Application from "../Models/Application.js";
+import Resume from "../Models/Resume.js";
+import Job from "../Models/Job.js";
 import { matchLiveJobs } from "../services/aiService.js";
 
 export const getStudentRecommendations = async (req, res, next) => {
@@ -258,3 +258,4 @@ export const getStudentSkills = async (req, res) => {
     });
   }
 };
+

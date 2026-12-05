@@ -1,7 +1,7 @@
 
-import User from "../models/User.js";
-import StudentProfile from "../models/StudentProfile.js";
-import RecruiterProfile from "../models/RecruiterProfile.js";
+import User from "../Models/User.js";
+import StudentProfile from "../Models/StudentProfile.js";
+import RecruiterProfile from "../Models/RecruiterProfile.js";
 import bcrypt from "bcryptjs";
 import generateToken from "../services/generateToken.js";
 
@@ -229,3 +229,4 @@ export const getMe = async (req, res, next) => {
     next(error);
   }
 };
+

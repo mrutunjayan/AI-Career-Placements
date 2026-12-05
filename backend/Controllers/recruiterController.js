@@ -1,7 +1,7 @@
 
-import RecruiterProfile from "../models/RecruiterProfile.js";
-import Job from "../models/Job.js";
-import Application from "../models/Application.js";
+import RecruiterProfile from "../Models/RecruiterProfile.js";
+import Job from "../Models/Job.js";
+import Application from "../Models/Application.js";
 
 export const getRecruiterProfile = async (req, res) => {
   try {
@@ -114,3 +114,4 @@ export const getRecruiterDashboard = async (req, res) => {
     });
   }
 };
+

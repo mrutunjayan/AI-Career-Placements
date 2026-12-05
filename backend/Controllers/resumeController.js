@@ -1,7 +1,7 @@
 
-import Resume from "../models/Resume.js";
-import StudentProfile from "../models/StudentProfile.js";
-import Notification from "../models/Notification.js";
+import Resume from "../Models/Resume.js";
+import StudentProfile from "../Models/StudentProfile.js";
+import Notification from "../Models/Notification.js";
 import imagekit from "../config/imagekit.js";
 
 const AI_SERVICE_URL =
@@ -215,3 +215,4 @@ export const deleteResume = async (req, res) => {
     });
   }
 };
+

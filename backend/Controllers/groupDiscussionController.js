@@ -1,4 +1,4 @@
-import GroupDiscussion from "../models/GroupDiscussion.js";
+import GroupDiscussion from "../Models/GroupDiscussion.js";
 import {
   evaluateGroupDiscussion,
   generateGroupDiscussionTopic,

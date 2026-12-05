@@ -1,9 +1,9 @@
 
-import User from "../models/User.js";
-import Job from "../models/Job.js";
-import Application from "../models/Application.js";
-import StudentProfile from "../models/StudentProfile.js";
-import RecruiterProfile from "../models/RecruiterProfile.js";
+import User from "../Models/User.js";
+import Job from "../Models/Job.js";
+import Application from "../Models/Application.js";
+import StudentProfile from "../Models/StudentProfile.js";
+import RecruiterProfile from "../Models/RecruiterProfile.js";
 
 export const getAdminDashboard = async (req, res) => {
   try {
@@ -252,3 +252,4 @@ export const getPlacementAnalytics = async (req, res) => {
     });
   }
 };
+

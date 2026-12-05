@@ -1,7 +1,7 @@
-import Application from "../models/Application.js";
-import Conversation from "../models/Conversation.js";
-import Job from "../models/Job.js";
-import Message from "../models/Message.js";
+import Application from "../Models/Application.js";
+import Conversation from "../Models/Conversation.js";
+import Job from "../Models/Job.js";
+import Message from "../Models/Message.js";
 
 const isParticipant = (conversation, userId) =>
   conversation.student.toString() === userId ||

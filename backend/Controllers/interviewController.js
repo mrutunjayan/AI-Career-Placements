@@ -1,5 +1,5 @@
 
-import MockInterview from "../models/MockInterview.js";
+import MockInterview from "../Models/MockInterview.js";
 
 import {
   generateInterviewQuestions,
@@ -335,3 +335,4 @@ export const getInterviewFeedback = async (req, res) => {
     });
   }
 };
+

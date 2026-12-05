@@ -1,8 +1,8 @@
 
-import Job from "../models/Job.js";
-import StudentProfile from "../models/StudentProfile.js";
-import User from "../models/User.js";
-import Notification from "../models/Notification.js";
+import Job from "../Models/Job.js";
+import StudentProfile from "../Models/StudentProfile.js";
+import User from "../Models/User.js";
+import Notification from "../Models/Notification.js";
 
 const publishJobUpdate = async (req, job, notify = false) => {
   const io = req.app.get("io");
@@ -264,3 +264,4 @@ export const getMyJobs = async (req, res) => {
     });
   }
 };
+

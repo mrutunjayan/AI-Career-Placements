@@ -1,9 +1,9 @@
 
-import Application from "../models/Application.js";
-import Job from "../models/Job.js";
-import Resume from "../models/Resume.js";
-import Notification from "../models/Notification.js";
-import StudentProfile from "../models/StudentProfile.js";
+import Application from "../Models/Application.js";
+import Job from "../Models/Job.js";
+import Resume from "../Models/Resume.js";
+import Notification from "../Models/Notification.js";
+import StudentProfile from "../Models/StudentProfile.js";
 import { generateCoverLetter } from "../services/aiService.js";
 
 const cleanText = (value, fallback = "", maxLength = 1000) =>
@@ -310,3 +310,4 @@ export const updateApplicationStatus = async (req, res, next) => {
     next(error);
   }
 };
+

@@ -1,4 +1,4 @@
-import Notification from "../models/Notification.js";
+import Notification from "../Models/Notification.js";
 
 export const getMyNotifications = async (req, res, next) => {
   try {
@@ -32,3 +32,4 @@ export const markMyNotificationsRead = async (req, res, next) => {
     next(error);
   }
 };
+
