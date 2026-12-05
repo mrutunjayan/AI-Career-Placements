@@ -25,7 +25,7 @@ import initializeSocket from "./socket.js";
 import {
   notFound,
   errorHandler
-} from "./middleware/errorMiddleware.js";
+} from "./Middleware/errorMiddleware.js";
 
 // Import routes
 import authRoutes from "./routes/authRoutes.js";
@@ -123,3 +123,4 @@ const startServer = async () => {
 };
 
 startServer();
+
